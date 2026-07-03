@@ -1,0 +1,6 @@
+services:
+  noisy-app:
+    build: .
+    container_name: noisy-app
+    ports:
+      - "8080:8080"
